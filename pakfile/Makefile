@@ -4,7 +4,6 @@ all:
 		demo.cfg \
 		fragfile.dat \
 		slime.cfg \
-		timer_aliases.cfg \
 		tot_aliases.cfg \
 		gfx.wad \
 		skins/red.png \
