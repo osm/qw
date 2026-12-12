@@ -4,12 +4,10 @@ all:
 		demo.cfg \
 		fragfile.dat \
 		slime.cfg \
-		tot_aliases.cfg \
+		tot_tp_aliases.cfg \
+		tot_tp_binds.cfg \
 		gfx.wad \
 		skins/red.png \
 		skins/white.png \
 		gfx/conback.lmp \
-		gfx/ranking.lmp \
-		textures/charsets/povo5f_slm.png \
-		textures/schloss/skydark_alpha.png \
-		textures/schloss/skydark_solid.png
+		textures/charsets/povo5f_slm.png
